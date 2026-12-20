@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-12-20T19:54:11",
+  "passed": true,
+  "baseline": {
+    "article_pages": 5,
+    "amazon_specific_pages": 0,
+    "amazon_fallback_pages": 0,
+    "ebay_specific_pages": 0,
+    "ebay_fallback_pages": 0,
+    "pages": {
+      "Running_powerful_AI_models_locally_5e0364": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Running_powerful_AI_models_locally_5e0364_hardware_match_by_memory_a285f3": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Running_powerful_AI_models_locally_5e0364_index": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Running_powerful_AI_models_locally_5e0364_inference_engine_choice_1fe938": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Running_powerful_AI_models_locally_5e0364_quantisation_quality_tradeoffs_4ac716": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      }
+    }
+  },
+  "current": {
+    "article_pages": 5,
+    "amazon_specific_pages": 0,
+    "amazon_fallback_pages": 0,
+    "ebay_specific_pages": 0,
+    "ebay_fallback_pages": 0,
+    "pages": {
+      "Running_powerful_AI_models_locally_5e0364": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Running_powerful_AI_models_locally_5e0364_hardware_match_by_memory_a285f3": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Running_powerful_AI_models_locally_5e0364_index": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Running_powerful_AI_models_locally_5e0364_inference_engine_choice_1fe938": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Running_powerful_AI_models_locally_5e0364_quantisation_quality_tradeoffs_4ac716": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      }
+    }
+  },
+  "shared_pages_compared": 5,
+  "regressions": []
+}

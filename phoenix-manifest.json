@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.2",
+  "site": {
+    "id": "l1-20261220-f-local-ai-models",
+    "identity_source": "legacy_job_id",
+    "network": "unassigned",
+    "title": "Local AI Hardware",
+    "canonical_url": "",
+    "description": "Practical guides on Local AI Hardware, organized for fast browsing and comparison.",
+    "primary_focus_id": "ai",
+    "focus_ids": [
+      "ai",
+      "technology"
+    ],
+    "primary_topic_ids": [],
+    "primary_subject_ids": []
+  },
+  "release_id": "release-7c5a89da79ce72cb47a8",
+  "previous_release_id": "release-7c5a89da79ce72cb47a8",
+  "generated_at": "2026-12-20T19:53:49Z",
+  "entity_entrypoints": [],
+  "pages": [
+    {
+      "id": "l1-20261220-f-local-ai-models:page:3fbef5caf5e8c34b69382aec",
+      "logical_id": "running-powerful-ai-models-locally-5e0364",
+      "identity_source": "article_manifest",
+      "canonical_url": "/running-powerful-ai-models-locally/",
+      "title": "How large a model can your own computer really run?",
+      "summary": "You can run genuinely capable AI models on hardware you already own — or on a single PC costing less than a mid-range laptop. The constraint that decides what works is memory: how many gigabytes your graphics card or unified memory pool has, and how quickly it can feed weights to the processor.",
+      "hierarchy": {
+        "level": 1,
+        "parent_id": null
+      },
+      "tags": [
+        "running-powerful-ai-models-locally-on-consumer-har"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:d00047c62728c744a81795b6583bb10f96000b361dfa9797690149d5a9cc77e7",
+      "reconciliation_fingerprint": "sha256:c459a08f17f73c146420d6e23a333227e86de08fe27017aa21a9c47541095455",
+      "updated_at": "2026-12-20T19:50:54Z"
+    },
+    {
+      "id": "l1-20261220-f-local-ai-models:page:9fb60a63195e5bc3d27f0aea",
+      "logical_id": "running-powerful-ai-models-locally-5e0364-hardware-match-by-memory-a285f3",
+      "identity_source": "article_manifest",
+      "canonical_url": "/which-hardware-actually-fits-the-model/",
+      "title": "Hardware Match",
+      "summary": "Dedicated graphics memory, Apple-style unified memory and plain system RAM each buy a different model size at a different speed.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-f-local-ai-models:page:3fbef5caf5e8c34b69382aec"
+      },
+      "tags": [
+        "running-powerful-ai-models-locally-on-consumer-har",
+        "hardware-match"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:129709dc96ca8d7b1a290fb1afdb531da989a63b1cf7e467e19f01c9be742606",
+      "reconciliation_fingerprint": "sha256:7e7118f2df3db0b9acee9f14b54d5a62d7329228b0c1bc73fc35986fe616fb24",
+      "updated_at": "2026-12-20T19:51:03Z"
+    },
+    {
+      "id": "l1-20261220-f-local-ai-models:page:017e26c6c85cb105dde66827",
+      "logical_id": "running-powerful-ai-models-locally-5e0364:index",
+      "identity_source": "generated_parent_logical_id",
+      "canonical_url": "/running-powerful-ai-models-locally-on-consumer-har/contents/",
+      "title": "All Topics",
+      "summary": "Guide to sub-topic pages of Running powerful AI models locally on consumer har, covering Hardware Match, Inference Engines and Quantisation Quality.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-f-local-ai-models:page:3fbef5caf5e8c34b69382aec"
+      },
+      "tags": [],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:cf99835bcc6dc7a824bb6f466d4a40e9d8f327ba0800ddc756eea333d39f7deb",
+      "reconciliation_fingerprint": "sha256:e52105a76991951e99b67e549177336e3a0ad2b62494228d941c50187d3f0eb5",
+      "updated_at": "2026-12-20"
+    },
+    {
+      "id": "l1-20261220-f-local-ai-models:page:e51bab318cc131e98c378e0f",
+      "logical_id": "running-powerful-ai-models-locally-5e0364-inference-engine-choice-1fe938",
+      "identity_source": "article_manifest",
+      "canonical_url": "/inference-engines/",
+      "title": "Inference Engines",
+      "summary": "The engine you pick decides whether a model runs at all on your hardware, and the same file can differ sharply in speed between tools.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-f-local-ai-models:page:3fbef5caf5e8c34b69382aec"
+      },
+      "tags": [
+        "running-powerful-ai-models-locally-on-consumer-har",
+        "inference-engines"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:a5594562c34ebcb739da1ed50d32dd874054969a764998079582da9022529da0",
+      "reconciliation_fingerprint": "sha256:9ab50440af1f7277d418e556ba4747e1ee1376fbc6fd85191696be3b6ad1fbbc",
+      "updated_at": "2026-12-20T19:50:58Z"
+    },
+    {
+      "id": "l1-20261220-f-local-ai-models:page:7ad531d07351072fccc5a7b0",
+      "logical_id": "running-powerful-ai-models-locally-5e0364-quantisation-quality-tradeoffs-4ac716",
+      "identity_source": "article_manifest",
+      "canonical_url": "/how-much-quality-do-you-lose-running/",
+      "title": "Quantisation Quality",
+      "summary": "Four-bit quantisation is what lets a large model fit on a consumer card, but the quality cost depends heavily on which format and bit width you choose.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-f-local-ai-models:page:3fbef5caf5e8c34b69382aec"
+      },
+      "tags": [
+        "running-powerful-ai-models-locally-on-consumer-har",
+        "quantisation-quality"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:e4e40396a9939959f8c5ba9394306fab0177ed2ba4c7252bbee56e22287b9c16",
+      "reconciliation_fingerprint": "sha256:e6a910ec075fe73a29f493c62e2919f19feb28a0c130e19a10a4120aec3ca187",
+      "updated_at": "2026-12-20T19:51:04Z"
+    }
+  ]
+}

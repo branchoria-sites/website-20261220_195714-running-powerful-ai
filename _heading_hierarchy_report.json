@@ -1,0 +1,397 @@
+{
+  "site_id": "l1-20261220-f-local-ai-models",
+  "status": "measured",
+  "pages_read": 5,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "Running_powerful_AI_models_locally_5e0364.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How large a model can your own computer really run?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 988,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 3313,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 3458,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How much memory a \"powerful\" model actually needs",
+            "position": 4741,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Quantisation is the lever that decides what fits",
+            "position": 8070,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "GPUs, unified memory and CPU inference compared",
+            "position": 10626,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Which inference software to run",
+            "position": 13718,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What speed to expect — bandwidth is the ceiling",
+            "position": 17618,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Matching hardware to the job: three realistic builds",
+            "position": 19898,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where local models still fall short — and when local wins",
+            "position": 22906,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 26235,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Circuit Board Background, circuit b Framed Wall Art Poster Canvas Print Picture",
+            "position": 32090,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Imbue Girl with a PCB Art Print Circuit Board Johannes Vermeer Pearl Earring Art",
+            "position": 37203,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Abstract circuit board 10 Wall Art Poster Print Home Decor Gift Idea",
+            "position": 41903,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Abstract circuit board 9 Wall Art Poster Print Home Decor Gift Idea",
+            "position": 47386,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 51677,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 17,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Running_powerful_AI_models_locally_5e0364_hardware_match_by_memory_a285f3.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Which hardware actually fits the model you want to run?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 894,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1039,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2350,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "GPU VRAM tiers: the fast path with a hard ceiling",
+            "position": 6641,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Unified memory: capacity you can afford, speed you cannot fully match",
+            "position": 14041,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "CPU and system RAM: bandwidth arithmetic explains almost everything",
+            "position": 22937,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Choosing between the three: a short decision path",
+            "position": 29862,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What shifts the verdict after purchase",
+            "position": 34530,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 39825,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 10,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Running_powerful_AI_models_locally_5e0364_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Running powerful AI models locally on consumer har: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in Running powerful AI models locally on consumer har",
+            "position": 72,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Running_powerful_AI_models_locally_5e0364_inference_engine_choice_1fe938.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Ollama, llama.cpp or v LLM: which engine fits your machine?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1075,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1220,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2545,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Ollama and LM Studio: the quickest route to a working model",
+            "position": 9497,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "llama.cpp and MLX: control over offload and the Apple-native path",
+            "position": 16085,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "vLLM, SGLang and TensorRT-LLM: when throughput and concurrency decide",
+            "position": 24678,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why the same model runs faster in one engine — and how to verify",
+            "position": 32790,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 46567,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 9,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Running_powerful_AI_models_locally_5e0364_quantisation_quality_tradeoffs_4ac716.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How much quality do you lose running models at four bits?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1066,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1211,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2516,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What four-bit quantisation actually changes",
+            "position": 7504,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Bit-width tiers: where the quality cliff sits",
+            "position": 13304,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where the loss shows up: reasoning, code and long context",
+            "position": 21777,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to test four-bit loss on your own work",
+            "position": 27352,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "When paying for more bits is worth it",
+            "position": 30769,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 35062,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 10,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "generated_at_utc": "2026-12-20T19:54:09.057689Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 4,
+    "pages_with_zero_infographics": 1,
+    "pages_review_recommended": 1,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 1
+    }
+  },
+  "pages": [
+    {
+      "basename": "Running_powerful_AI_models_locally_5e0364_index",
+      "title": "Running powerful AI models locally on consumer har: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "Running_powerful_AI_models_locally_5e0364",
+      "title": "How large a model can your own computer really run?",
+      "infographic_count": 3,
+      "templates": [
+        "versus",
+        "cards_grid",
+        "fact_box_sidebar"
+      ],
+      "roles": [
+        "comparison",
+        "summary",
+        "summary"
+      ],
+      "titles": [
+        "GPU vs Apple Silicon Inference",
+        "Local AI Hardware Budget Tiers",
+        "Model Memory Requirements at Q4"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Running_powerful_AI_models_locally_5e0364_hardware_match_by_memory_a285f3",
+      "title": "Which hardware actually fits the model you want to run?",
+      "infographic_count": 3,
+      "templates": [
+        "process_steps",
+        "comparison_columns",
+        "pyramid_levels"
+      ],
+      "roles": [
+        "process",
+        "comparison",
+        "taxonomy"
+      ],
+      "titles": [
+        "Local LLM Hardware Selection Path",
+        "VRAM vs Unified Memory Tradeoffs",
+        "Inference Hardware Performance Tiers"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.125,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Running_powerful_AI_models_locally_5e0364_inference_engine_choice_1fe938",
+      "title": "Ollama, llama.cpp or v LLM: which engine fits your machine?",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "quadrant",
+        "list_vertical"
+      ],
+      "roles": [
+        "chronology",
+        "comparison",
+        "summary"
+      ],
+      "titles": [
+        "Local LLM Engine Selection Path",
+        "Ollama vs llama.cpp Trade offs",
+        "v LLM and SG Lang Serving Mechanisms"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.111,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Running_powerful_AI_models_locally_5e0364_quantisation_quality_tradeoffs_4ac716",
+      "title": "How much quality do you lose running models at four bits?",
+      "infographic_count": 3,
+      "templates": [
+        "structure_anatomy",
+        "tree_map",
+        "timeline_history"
+      ],
+      "roles": [
+        "taxonomy",
+        "taxonomy",
+        "chronology"
+      ],
+      "titles": [
+        "GGUF Bit width Quality Tiers",
+        "Vulnerable Tasks for Low Bit Quantisation",
+        "Testing Four Bit Quantisation Loss"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.25,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "contract_version": "SLUG_PERMALINK_HISTORY_V1",
+  "lifecycle_contract_version": "SLUG_LIFECYCLE_CONTRACT_V1",
+  "pages": {
+    "Running_powerful_AI_models_locally_5e0364": {
+      "permalink": "/running-powerful-ai-models-locally/",
+      "title": "How large a model can your own computer really run?"
+    },
+    "Running_powerful_AI_models_locally_5e0364_hardware_match_by_memory_a285f3": {
+      "permalink": "/which-hardware-actually-fits-the-model/",
+      "title": "Which hardware actually fits the model you want to run?"
+    },
+    "Running_powerful_AI_models_locally_5e0364_index": {
+      "permalink": "/running-powerful-ai-models-locally-on-consumer-har/contents/",
+      "title": "Running powerful AI models locally on consumer har: All Topics"
+    },
+    "Running_powerful_AI_models_locally_5e0364_inference_engine_choice_1fe938": {
+      "permalink": "/inference-engines/",
+      "title": "Ollama, llama.cpp or v LLM: which engine fits your machine?"
+    },
+    "Running_powerful_AI_models_locally_5e0364_quantisation_quality_tradeoffs_4ac716": {
+      "permalink": "/how-much-quality-do-you-lose-running/",
+      "title": "How much quality do you lose running models at four bits?"
+    }
+  },
+  "records": []
+}

@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "links_scanned": 38,
+  "unreadable_destination_total": 12,
+  "links": [
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364.md",
+      "anchor": "https://hardwarepedia.com/learn/local-ai",
+      "target": "https://hardwarepedia.com/learn/local-ai",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364.md",
+      "anchor": "https://www.layer3labs.io/guides/best-local-llms",
+      "target": "https://www.layer3labs.io/guides/best-local-llms",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364.md",
+      "anchor": "https://www.engadget.com/2307701/pc-hardware-needed-run-local-ai-model/",
+      "target": "https://www.engadget.com/2307701/pc-hardware-needed-run-local-ai-model/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364.md",
+      "anchor": "https://shop.zimaspace.com/blogs/tech-ai-hub/best-ai-models-for-running-locally-on-consumer-hardware",
+      "target": "https://shop.zimaspace.com/blogs/tech-ai-hub/best-ai-models-for-running-locally-on-consumer-hardware",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364.md",
+      "anchor": "https://www.layer3labs.io/guides/best-local-llm-for-coding",
+      "target": "https://www.layer3labs.io/guides/best-local-llm-for-coding",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364.md",
+      "anchor": "https://fast.io/resources/best-local-ai-models-2026/",
+      "target": "https://fast.io/resources/best-local-ai-models-2026/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364.md",
+      "anchor": "https://lukaszadam.com/best-local-ai-pc",
+      "target": "https://lukaszadam.com/best-local-ai-pc",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_hardware_match_by_memory_a285f3.md",
+      "anchor": "https://computingforgeeks.com/unified-memory-vs-vram-for-ai/",
+      "target": "https://computingforgeeks.com/unified-memory-vs-vram-for-ai/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_hardware_match_by_memory_a285f3.md",
+      "anchor": "https://guaardvark.com/hardware/unified-memory/",
+      "target": "https://guaardvark.com/hardware/unified-memory/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_hardware_match_by_memory_a285f3.md",
+      "anchor": "https://www.geekom.co.uk/unified-memory-vs-vram-for-local-llm-inference",
+      "target": "https://www.geekom.co.uk/unified-memory-vs-vram-for-local-llm-inference",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_hardware_match_by_memory_a285f3.md",
+      "anchor": "https://aicybr.com/blog/128gb-unified-memory-vs-32gb-vram-local-ai",
+      "target": "https://aicybr.com/blog/128gb-unified-memory-vs-32gb-vram-local-ai",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_hardware_match_by_memory_a285f3.md",
+      "anchor": "https://www.layer3labs.io/tools/local-ai-hardware-calculator",
+      "target": "https://www.layer3labs.io/tools/local-ai-hardware-calculator",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_hardware_match_by_memory_a285f3.md",
+      "anchor": "https://datahardware.ai/blog/unified-memory-vs-vram-for-local-ai-2026",
+      "target": "https://datahardware.ai/blog/unified-memory-vs-vram-for-local-ai-2026",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_hardware_match_by_memory_a285f3.md",
+      "anchor": "https://localmodel.run/guides/vram-vs-ram",
+      "target": "https://localmodel.run/guides/vram-vs-ram",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_hardware_match_by_memory_a285f3.md",
+      "anchor": "https://www.promptquorum.com/local-llms/local-llm-hardware-guide",
+      "target": "https://www.promptquorum.com/local-llms/local-llm-hardware-guide",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_hardware_match_by_memory_a285f3.md",
+      "anchor": "https://en.wikipedia.org/wiki/List\\_of\\_Nvidia\\_graphics\\_processing\\_units",
+      "target": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_hardware_match_by_memory_a285f3.md",
+      "anchor": "https://en.wikipedia.org/wiki/Hopper\\_(microarchitecture)",
+      "target": "https://en.wikipedia.org/wiki/Hopper_(microarchitecture)",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_hardware_match_by_memory_a285f3.md",
+      "anchor": "https://en.wikipedia.org/wiki/RDNA\\_3",
+      "target": "https://en.wikipedia.org/wiki/RDNA_3",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_hardware_match_by_memory_a285f3.md",
+      "anchor": "https://en.wikipedia.org/wiki/Transistor\\_count",
+      "target": "https://en.wikipedia.org/wiki/Transistor_count",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_inference_engine_choice_1fe938.md",
+      "anchor": "https://llmconfigurator.com/en/guides/inference-engine-comparison",
+      "target": "https://llmconfigurator.com/en/guides/inference-engine-comparison",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_inference_engine_choice_1fe938.md",
+      "anchor": "https://www.local-llm.net/compare/inference-engines-2026/",
+      "target": "https://www.local-llm.net/compare/inference-engines-2026/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_inference_engine_choice_1fe938.md",
+      "anchor": "https://inferenceacademy.com/compare",
+      "target": "https://inferenceacademy.com/compare",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_inference_engine_choice_1fe938.md",
+      "anchor": "https://www.techplained.com/ollama-vs-vllm-vs-llamacpp",
+      "target": "https://www.techplained.com/ollama-vs-vllm-vs-llamacpp",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_inference_engine_choice_1fe938.md",
+      "anchor": "https://tensorfoundry.io/blog/llm-inference-servers-compared",
+      "target": "https://tensorfoundry.io/blog/llm-inference-servers-compared",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_inference_engine_choice_1fe938.md",
+      "anchor": "https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared",
+      "target": "https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_inference_engine_choice_1fe938.md",
+      "anchor": "https://codersera.com/blog/ollama-vs-lm-studio-vs-vllm-vs-llama-cpp-vs-mlx-2026/",
+      "target": "https://codersera.com/blog/ollama-vs-lm-studio-vs-vllm-vs-llama-cpp-vs-mlx-2026/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_inference_engine_choice_1fe938.md",
+      "anchor": "https://leetllm.com/blog/llm-inference-engine-comparison-2026",
+      "target": "https://leetllm.com/blog/llm-inference-engine-comparison-2026",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_inference_engine_choice_1fe938.md",
+      "anchor": "http://arxiv.org/abs/2511.05502",
+      "target": "http://arxiv.org/abs/2511.05502",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_inference_engine_choice_1fe938.md",
+      "anchor": "https://arxiv.org/abs/2611.37129",
+      "target": "https://arxiv.org/abs/2611.37129",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_inference_engine_choice_1fe938.md",
+      "anchor": "https://arxiv.org/abs/2610.31479",
+      "target": "https://arxiv.org/abs/2610.31479",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_quantisation_quality_tradeoffs_4ac716.md",
+      "anchor": "https://arxiv.org/html/2402.16775v1",
+      "target": "https://arxiv.org/html/2402.16775v1",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_quantisation_quality_tradeoffs_4ac716.md",
+      "anchor": "https://psyll.com/articles/technology/ai-machine-learning/4-bit-quantization-the-real-trade-offs-explained",
+      "target": "https://psyll.com/articles/technology/ai-machine-learning/4-bit-quantization-the-real-trade-offs-explained",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_quantisation_quality_tradeoffs_4ac716.md",
+      "anchor": "https://www.sitepoint.com/quantized-local-llms-4bit-vs-8bit-analysis/",
+      "target": "https://www.sitepoint.com/quantized-local-llms-4bit-vs-8bit-analysis/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_quantisation_quality_tradeoffs_4ac716.md",
+      "anchor": "https://ai-tldr.dev/learn/local-open-models/quantization-and-formats/quantization-quality-loss/",
+      "target": "https://ai-tldr.dev/learn/local-open-models/quantization-and-formats/quantization-quality-loss/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_quantisation_quality_tradeoffs_4ac716.md",
+      "anchor": "https://synthmetric.com/quantization-in-plain-english-8%E2%80%91bit-4%E2%80%91bit-and-what-you-lose/",
+      "target": "https://synthmetric.com/quantization-in-plain-english-8%E2%80%91bit-4%E2%80%91bit-and-what-you-lose/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_quantisation_quality_tradeoffs_4ac716.md",
+      "anchor": "https://www.vertexcybertech.com/blog/llm-quantization",
+      "target": "https://www.vertexcybertech.com/blog/llm-quantization",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_quantisation_quality_tradeoffs_4ac716.md",
+      "anchor": "https://dasroot.net/posts/2026/02/quantization-tradeoffs-4-bit-8-bit-fp16-production/",
+      "target": "https://dasroot.net/posts/2026/02/quantization-tradeoffs-4-bit-8-bit-fp16-production/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Running_powerful_AI_models_locally_5e0364_quantisation_quality_tradeoffs_4ac716.md",
+      "anchor": "https://arxiv.org/abs/2610.18343",
+      "target": "https://arxiv.org/abs/2610.18343",
+      "generic": false,
+      "probable_mismatch": false
+    }
+  ],
+  "generic_anchor_total": 0,
+  "probable_mismatch_total": 0,
+  "overoptimized_anchors": {},
+  "overoptimized_anchor_total": 0,
+  "rule": {
+    "generic_vocabulary": [
+      "click here",
+      "details",
+      "here",
+      "learn more",
+      "more info",
+      "read more",
+      "see more",
+      "this article",
+      "this page"
+    ],
+    "max_distinct_destinations_per_anchor": 1
+  },
+  "grants_authority": false,
+  "site_id": "l1-20261220-f-local-ai-models",
+  "pages_read": 5,
+  "status": "measured"
+}

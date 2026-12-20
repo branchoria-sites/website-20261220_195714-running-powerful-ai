@@ -1,0 +1,21 @@
+{
+ "schema_version": 1,
+ "constraint": "TITLE_SERP_BOUND_V1",
+ "bound": 60,
+ "audited": 5,
+ "violations": 0,
+ "findings": [],
+ "grants_authority": false,
+ "enforced_findings": [
+  {
+   "schema_version": 1,
+   "constraint": "TITLE_SERP_BOUND_V1",
+   "page_id": "Running_powerful_AI_models_locally_5e0364_index",
+   "title": "Running powerful AI models locally on consumer har: All Topics",
+   "char_count": 62,
+   "bound": 60,
+   "derived_serp_title": "Running powerful AI models locally on consumer har: All",
+   "seo_title_set": true
+  }
+ ]
+}

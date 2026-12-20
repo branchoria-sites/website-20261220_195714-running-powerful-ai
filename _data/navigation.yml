@@ -1,0 +1,17 @@
+sidebar_generated:
+- title: Running powerful AI models locally...
+  title_full: How large a model can your own computer really run?
+  url: /running-powerful-ai-models-locally/
+  children:
+  - title: Hardware Match
+    title_full: Which hardware actually fits the model you want to run? | Local AI Hardware
+    url: /which-hardware-actually-fits-the-model/
+  - title: Inference Engines
+    title_full: 'Ollama, llama.cpp or vLLM: which engine fits your machine? | Local AI Hardware'
+    url: /inference-engines/
+  - title: Quantisation Quality
+    title_full: How much quality do you lose running models at four bits? | Local AI Hardware
+    url: /how-much-quality-do-you-lose-running/
+  - title: All Topics
+    title_full: 'Running powerful AI models locally on consumer har: All Topics | Local AI Hardware'
+    url: /running-powerful-ai-models-locally-on-consumer-har/contents/

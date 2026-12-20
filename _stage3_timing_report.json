@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "page_count": 4,
+  "total_page_seconds": 51.4231,
+  "average_page_seconds": 12.8558,
+  "phase_totals_seconds": {
+    "media_svg": 40.856,
+    "monetization": 9.0304,
+    "content_assembly": 0.7275,
+    "quality_write": 0.409,
+    "internal_links": 0.14,
+    "preparation": 0.1326,
+    "content_cleanup_final": 0.1141,
+    "youtube": 0.0114,
+    "content_cleanup_initial": 0.002
+  },
+  "slowest_pages": [
+    {
+      "base_name": "Running_powerful_AI_models_locally_5e0364",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 17.2496,
+      "phases": {
+        "preparation": 0.0304,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0451,
+        "content_cleanup_final": 0.0347,
+        "media_svg": 10.9493,
+        "youtube": 0.0031,
+        "content_assembly": 0.1801,
+        "monetization": 5.8819,
+        "quality_write": 0.1244
+      }
+    },
+    {
+      "base_name": "Running_powerful_AI_models_locally_5e0364_inference_engine_choice_1fe938",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.7886,
+      "phases": {
+        "preparation": 0.0361,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0369,
+        "content_cleanup_final": 0.0277,
+        "media_svg": 10.6521,
+        "youtube": 0.0027,
+        "content_assembly": 0.2079,
+        "monetization": 1.7189,
+        "quality_write": 0.1058
+      }
+    },
+    {
+      "base_name": "Running_powerful_AI_models_locally_5e0364_hardware_match_by_memory_a285f3",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 11.8011,
+      "phases": {
+        "preparation": 0.0351,
+        "content_cleanup_initial": 0.0008,
+        "internal_links": 0.039,
+        "content_cleanup_final": 0.0321,
+        "media_svg": 10.0112,
+        "youtube": 0.0037,
+        "content_assembly": 0.1936,
+        "monetization": 1.3883,
+        "quality_write": 0.0973
+      }
+    },
+    {
+      "base_name": "Running_powerful_AI_models_locally_5e0364_quantisation_quality_tradeoffs_4ac716",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 9.5838,
+      "phases": {
+        "preparation": 0.031,
+        "content_cleanup_initial": 0.0002,
+        "internal_links": 0.019,
+        "content_cleanup_final": 0.0196,
+        "media_svg": 9.2434,
+        "youtube": 0.0019,
+        "content_assembly": 0.1459,
+        "monetization": 0.0413,
+        "quality_write": 0.0815
+      }
+    }
+  ],
+  "pages": [
+    {
+      "base_name": "Running_powerful_AI_models_locally_5e0364_inference_engine_choice_1fe938",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.7886,
+      "phases": {
+        "preparation": 0.0361,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0369,
+        "content_cleanup_final": 0.0277,
+        "media_svg": 10.6521,
+        "youtube": 0.0027,
+        "content_assembly": 0.2079,
+        "monetization": 1.7189,
+        "quality_write": 0.1058
+      }
+    },
+    {
+      "base_name": "Running_powerful_AI_models_locally_5e0364",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 17.2496,
+      "phases": {
+        "preparation": 0.0304,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0451,
+        "content_cleanup_final": 0.0347,
+        "media_svg": 10.9493,
+        "youtube": 0.0031,
+        "content_assembly": 0.1801,
+        "monetization": 5.8819,
+        "quality_write": 0.1244
+      }
+    },
+    {
+      "base_name": "Running_powerful_AI_models_locally_5e0364_hardware_match_by_memory_a285f3",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 11.8011,
+      "phases": {
+        "preparation": 0.0351,
+        "content_cleanup_initial": 0.0008,
+        "internal_links": 0.039,
+        "content_cleanup_final": 0.0321,
+        "media_svg": 10.0112,
+        "youtube": 0.0037,
+        "content_assembly": 0.1936,
+        "monetization": 1.3883,
+        "quality_write": 0.0973
+      }
+    },
+    {
+      "base_name": "Running_powerful_AI_models_locally_5e0364_quantisation_quality_tradeoffs_4ac716",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 9.5838,
+      "phases": {
+        "preparation": 0.031,
+        "content_cleanup_initial": 0.0002,
+        "internal_links": 0.019,
+        "content_cleanup_final": 0.0196,
+        "media_svg": 9.2434,
+        "youtube": 0.0019,
+        "content_assembly": 0.1459,
+        "monetization": 0.0413,
+        "quality_write": 0.0815
+      }
+    }
+  ],
+  "timed_pages": 4,
+  "denominator_scope": "timed_pages_only",
+  "parallel": {
+    "enabled": true,
+    "mode": "process",
+    "worker_count": 3,
+    "workers_raw": "auto",
+    "max_workers": 3,
+    "progress_interval_seconds": 60.0,
+    "queued_rebuild_pages": 4,
+    "reused_pages": 0,
+    "rebuilt_pages": 4,
+    "error_pages": 0,
+    "page_work_wall_seconds": 31.153,
+    "rebuilt_pages_per_minute": 7.7039,
+    "queued_rebuild_pages_per_minute": 7.7039,
+    "apparent_page_work_speedup": 1.6507,
+    "youtube_cache_prepare": {
+      "entries": 11,
+      "updated": false,
+      "elapsed_seconds": 0.0007
+    },
+    "process_worker_diagnostics": {
+      "completed_pages": 4,
+      "successful_pages": 4,
+      "failed_pages": 0,
+      "worker_summary": {
+        "47500": {
+          "pages": 2,
+          "successes": 2,
+          "failures": 0,
+          "total_worker_seconds": 22.3806,
+          "max_worker_seconds": 12.7931,
+          "last_base_name": "Running_powerful_AI_models_locally_5e0364_quantisation_quality_tradeoffs_4ac716"
+        },
+        "5180": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 17.2554,
+          "max_worker_seconds": 17.2554,
+          "last_base_name": "Running_powerful_AI_models_locally_5e0364"
+        },
+        "24160": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 11.805,
+          "max_worker_seconds": 11.805,
+          "last_base_name": "Running_powerful_AI_models_locally_5e0364_hardware_match_by_memory_a285f3"
+        }
+      },
+      "slowest_worker_pages": [
+        {
+          "base_name": "Running_powerful_AI_models_locally_5e0364",
+          "level": 1,
+          "success": true,
+          "worker_pid": 5180,
+          "worker_duration_seconds": 17.2554,
+          "total_seconds": 17.2496,
+          "worker_started_at_utc": "2026-12-20T19:53:21.794488Z",
+          "worker_finished_at_utc": "2026-12-20T19:53:39.044100Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Running_powerful_AI_models_locally_5e0364_inference_engine_choice_1fe938",
+          "level": 2,
+          "success": true,
+          "worker_pid": 47500,
+          "worker_duration_seconds": 12.7931,
+          "total_seconds": 12.7886,
+          "worker_started_at_utc": "2026-12-20T19:53:26.232072Z",
+          "worker_finished_at_utc": "2026-12-20T19:53:39.020682Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Running_powerful_AI_models_locally_5e0364_hardware_match_by_memory_a285f3",
+          "level": 2,
+          "success": true,
+          "worker_pid": 24160,
+          "worker_duration_seconds": 11.805,
+          "total_seconds": 11.8011,
+          "worker_started_at_utc": "2026-12-20T19:53:31.054727Z",
+          "worker_finished_at_utc": "2026-12-20T19:53:42.855857Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Running_powerful_AI_models_locally_5e0364_quantisation_quality_tradeoffs_4ac716",
+          "level": 2,
+          "success": true,
+          "worker_pid": 47500,
+          "worker_duration_seconds": 9.5875,
+          "total_seconds": 9.5838,
+          "worker_started_at_utc": "2026-12-20T19:53:39.025468Z",
+          "worker_finished_at_utc": "2026-12-20T19:53:48.609332Z",
+          "result_merge_seconds": 0.0
+        }
+      ]
+    }
+  }
+}

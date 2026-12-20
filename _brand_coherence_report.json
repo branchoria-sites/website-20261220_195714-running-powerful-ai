@@ -1,0 +1,19 @@
+{
+ "brand_config_error": "",
+ "brand_name": "Local AI Hardware",
+ "brand_tokens_searched": [
+  "local",
+  "ai",
+  "hardware"
+ ],
+ "full_phrase_match_count": 3,
+ "generated_at": "2026-12-20T19:54:09",
+ "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...els-locally/' | relative_url }}\" title=\"local ai hardware\" aria-label=\"open page: local ai hardwa...\"; pages/Running_powerful_AI_models_locally_5e0364.md: \"...ion-2-dark.svg\" | relative_url }}\" alt=\"local ai hardware budget tiers\" data-theme-src-dark=\"{{ \"...\"; pages/Running_powerful_AI_models_locally_5e0364_hardware_match_by_memory_a285f3.md: \"...rrer nofollow\" aria-label=\"view source: local ai hardware calculator: gpu &amp; vram for llms \u2014 l...\"",
+ "page_sources_scanned": 6,
+ "page_sources_unread": 0,
+ "page_sources_unread_paths": [],
+ "schema_version": 2,
+ "token_match_count": 3,
+ "verdict": "coherent",
+ "warning": false
+}
